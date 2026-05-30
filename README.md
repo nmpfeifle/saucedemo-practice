@@ -13,12 +13,31 @@ The full task description is in [ASSESSMENT.md](ASSESSMENT.md). Please read it b
 
 ## Setup
 
-Clone this repository, then install dependencies:
+1. Clone this repository to your local machine:
 
-```bash
-npm install
-npx playwright install
-```
+   ```bash
+   git clone https://github.com/rdpfeifle/swag_labs_ecommerce.git
+   cd swag_labs_ecommerce
+   ```
+
+2. Create a **new public repository** under your own GitHub account.
+
+3. Reset the git history and connect to your new repo:
+
+   ```bash
+   rm -rf .git
+   git init
+   git remote add origin <your-new-repo-url>
+   ```
+
+4. Install dependencies:
+
+   ```bash
+   npm install
+   npx playwright install
+   ```
+
+> **Please do not fork this repository.** Forks are publicly linked back to the original and visible to other candidates.
 
 ## Running Tests
 
